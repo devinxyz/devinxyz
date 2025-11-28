@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Devin Prianto, a graduate of Informatics Engineering from Muhammadiyah University of Purwokerto. I have a strong interest and expertise in web development and user interface/user experience (UI/UX) design.<br><br>During my studies, I actively worked on various projects, particularly web development and design projects. I am proficient in technologies such as HTML, CSS, JavaScript, PHP, CodeIgniter, Laravel, React and MySQL. I am also proficient in UI/UX design tools like Figma and am familiar with using GitHub for project management.<br><br>I am a quick learner, comfortable working both in teams and independently, and have a strong interest in continuing to grow in the field of technology. Currently, I am open to opportunities as a Web Developer, Front-End Developer, or UI/UX Designer.
+I am Devin Prianto, a graduate of Informatics Engineering from Muhammadiyah University of Purwokerto. I have a strong interest and expertise in web development and user interface/user experience (UI/UX) design.
 
 
 ## 🌐 Socials:
